@@ -1,0 +1,40 @@
+quantity,value,note
+C2 d of M,-0.6665293601798962,177 pairs
+"C2 p of M, single-step max-T (stored 0.480)",0.47950409918016396,
+"C2 p of M, unadjusted",0.0001999600079984003,
+"C2 p of M, step-down max-T",0.0001999600079984003,
+  share of swaps in which the largest |d| is level_S,0.6976,observed |d| 3.38; 95th pct of its null 1.10
+  share of swaps in which the largest |d| is level_H_lemma,0.2272,observed |d| 2.55; 95th pct of its null 0.81
+  share of swaps in which the largest |d| is events_per_window,0.0618,observed |d| 2.30; 95th pct of its null 0.86
+  share of swaps in which the largest |d| is level_H,0.011,observed |d| 1.59; 95th pct of its null 0.62
+  95th percentile of the null |d| of M itself,0.21953876035671888,
+"C2 p of M, single-step, with S left out of the family",0.3249350129974005,
+C2 share of pairs with the report lower on M,0.7344632768361582,
+C2 sign test p,3.381410353442413e-10,
+"C2 d of M, bootstrap 95% low",-0.9558296660975787,
+"C2 d of M, bootstrap 95% high",-0.5028402564740088,
+C1 d of M on the same reports,-1.166794541508639,176 pairs
+median M: reports,0.1549143807613975,
+median M: matched,0.1939742463330809,
+median M: predecessors (mean per report),0.17832744248760654,
+"C2 d of M, reports with one predecessor",-0.5306997928069679,43 pairs
+"C1 rho of M with H, reports",-0.38376427592507995,
+"C1 rho of M with S, reports",-0.4506289020861885,
+"C1 rho of M with H, human",-0.3836683417085427,
+"C1 rho of M with S, human",-0.29298005177402164,
+C1 d of M with H and S held fixed,-1.800762667288686,lower in 0.96 of pairs
+"C1 held-out pairs ordered correctly, H, S",0.9713567839195981,
+"C1 held-out pairs ordered correctly, S",0.9698492462311558,
+"C1 held-out pairs ordered correctly, M",0.8241206030150753,
+"C1 held-out pairs ordered correctly, H, S, M",0.9909547738693467,
+"C2 rho of M with H, reports",-0.4046934782985059,
+"C2 rho of M with S, reports",-0.4943387406727724,
+"C2 rho of M with H, human",-0.4950804558896567,
+"C2 rho of M with S, human",-0.2734201787331565,
+C2 d of M with H and S held fixed,-1.8821664702320167,lower in 0.97 of pairs
+"C2 held-out pairs ordered correctly, H, S",1.0,
+"C2 held-out pairs ordered correctly, S",1.0,
+"C2 held-out pairs ordered correctly, M",0.7344632768361581,
+"C2 held-out pairs ordered correctly, H, S, M",1.0,
+C2 d of occupancy_mean_z,1.5174884945230231,step-down p 0.0002
+C2 d of burst_share_z,1.2406282983706036,step-down p 0.0002

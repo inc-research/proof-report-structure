@@ -1,0 +1,4 @@
+lab,level_H,level_S,level_M,occupancy_mean,burst_share,occupancy_mean_z,burst_share_z,n
+Anthropic,1,4,4,4,3,2,3,4
+Google,10,10,9,8,8,9,8,10
+OpenAI,25,26,21,24,16,3,4,26

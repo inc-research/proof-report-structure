@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the paper."
+title: "The informational structure of AI-lab proof reports, compared with human proof papers"
+type: software
+authors:
+  - family-names: Carleton
+    given-names: Ian
+    email: software@inc-research.com
+    orcid: "https://orcid.org/0009-0000-5071-0367"
+repository-code: "https://github.com/inc-research/proof-report-structure"
+license: MIT
+version: 1.0.0
+date-released: "2026-12-17"
+doi: "10.5281/zenodo.25338562"
+preferred-citation:
+  type: report
+  title: "The informational structure of AI-lab proof reports, compared with human proof papers"
+  authors:
+    - family-names: Carleton
+      given-names: Ian
+      orcid: "https://orcid.org/0009-0000-5071-0367"
+  year: 2026
+  version: 1.0.0
+  doi: "10.5281/zenodo.25338562"
+  publisher:
+    name: Zenodo
+  url: "https://doi.org/10.5281/zenodo.25338562"

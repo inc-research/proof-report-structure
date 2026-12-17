@@ -1,0 +1,201 @@
+ai,discipline,half,match,preds,c1,c2
+ant-001,Theoretical computer science,B,hum-match-0001,hum-pred-0039|hum-pred-0161|hum-pred-0182,True,True
+ant-002,Theoretical computer science,B,hum-match-0002,,True,False
+ant-003,Mathematical physics,B,hum-match-0003,hum-pred-0332|hum-pred-0339|hum-pred-0356,True,True
+ant-004,Mathematical physics,B,hum-match-0004,hum-pred-0054|hum-pred-0062|hum-pred-0080,True,True
+goo-001,Game theory and algorithms,B,hum-match-0005,hum-pred-0373,True,True
+goo-002,Game theory and algorithms,A,hum-match-0006,,True,False
+goo-003,Theoretical computer science,B,hum-match-0007,hum-pred-0121,True,True
+goo-004,Theoretical computer science,A,hum-match-0008,hum-pred-0267,True,True
+goo-005,Theoretical computer science,B,hum-match-0009,,True,False
+goo-006,Game theory and algorithms,B,hum-match-0010,,True,False
+goo-007,Theoretical computer science,A,hum-match-0011,,True,False
+goo-008,Theoretical computer science,A,hum-match-0012,hum-pred-0215,True,True
+goo-009,Game theory and algorithms,A,hum-match-0013,hum-pred-0255|hum-pred-0295|hum-pred-0352,True,True
+goo-010,Learning theory,A,hum-match-0014,hum-pred-0262,True,True
+oai-0002,Mathematical logic,A,hum-match-0015,hum-pred-0001|hum-pred-0248|hum-pred-0272,True,True
+oai-0006,Algebra,B,hum-match-0016,hum-pred-0043,True,True
+oai-0009,Algebra,A,hum-match-0017,hum-pred-0060|hum-pred-0124,True,True
+oai-0010,Algebra,B,hum-match-0018,hum-pred-0060,True,True
+oai-0012,Combinatorics,A,hum-match-0019,hum-pred-0053|hum-pred-0158|hum-pred-0306,True,True
+oai-0014,Algebra,B,hum-match-0020,hum-pred-0018|hum-pred-0041|hum-pred-0077,True,True
+oai-0015,Combinatorics,B,hum-match-0021,hum-pred-0138|hum-pred-0176|hum-pred-0359,True,True
+oai-0016,Algebra,A,hum-match-0022,hum-pred-0199|hum-pred-0253|hum-pred-0273,True,True
+oai-0017,Theoretical computer science,A,hum-match-0023,hum-pred-0082,True,True
+oai-0019,Mathematical physics,A,hum-match-0024,hum-pred-0218|hum-pred-0249|hum-pred-0341,True,True
+oai-0024,Combinatorics,A,hum-match-0025,hum-pred-0171|hum-pred-0331|hum-pred-0351,True,True
+oai-0029,Convex and metric geometry,A,hum-match-0026,hum-pred-0056|hum-pred-0213|hum-pred-0372,True,True
+oai-0032,Theoretical computer science,A,hum-match-0027,hum-pred-0181|hum-pred-0322,True,True
+oai-0035,Differential geometry,B,hum-match-0028,hum-pred-0049|hum-pred-0137|hum-pred-0152,True,True
+oai-0037,Differential geometry,A,hum-match-0029,hum-pred-0006|hum-pred-0180|hum-pred-0223,True,True
+oai-0041,Algebra,A,hum-match-0030,hum-pred-0190|hum-pred-0311|hum-pred-0362,True,True
+oai-0044,Combinatorics,A,hum-match-0031,hum-pred-0154|hum-pred-0157,True,True
+oai-0047,Probability and statistical mechanics,B,hum-match-0032,hum-pred-0019|hum-pred-0020,True,True
+oai-0048,Combinatorics,B,hum-match-0033,hum-pred-0122|hum-pred-0256,True,True
+oai-0049,Operator algebras,A,hum-match-0034,hum-pred-0055|hum-pred-0240,True,True
+oai-0052,Algebra,B,hum-match-0035,hum-pred-0064|hum-pred-0078|hum-pred-0170,True,True
+oai-0053,Differential geometry,A,hum-match-0036,hum-pred-0167|hum-pred-0232|hum-pred-0279,True,True
+oai-0059,Differential geometry,B,hum-match-0037,hum-pred-0010,True,True
+oai-0062,Functional analysis,A,hum-match-0038,hum-pred-0229|hum-pred-0300,True,True
+oai-0065,Convex and metric geometry,B,hum-match-0039,hum-pred-0155|hum-pred-0222,True,True
+oai-0073,Group theory,B,hum-match-0040,hum-pred-0050|hum-pred-0079|hum-pred-0239,True,True
+oai-0075,Combinatorics,B,hum-match-0041,hum-pred-0151|hum-pred-0227|hum-pred-0346,True,True
+oai-0079,Differential geometry,B,hum-match-0042,hum-pred-0022,True,True
+oai-0080,Combinatorics,B,hum-match-0043,hum-pred-0048|hum-pred-0207,True,True
+oai-0086,Functional analysis,B,hum-match-0044,,True,False
+oai-0092,Convex and metric geometry,A,hum-match-0045,hum-pred-0250,True,True
+oai-0094,Combinatorics,A,hum-match-0046,hum-pred-0117|hum-pred-0193|hum-pred-0319,True,True
+oai-0095,Number theory,A,hum-match-0047,hum-pred-0163|hum-pred-0374,True,True
+oai-0096,Probability and statistical mechanics,A,hum-match-0048,hum-pred-0019|hum-pred-0020,True,True
+oai-0100,Convex and metric geometry,A,hum-match-0049,hum-pred-0109|hum-pred-0355,True,True
+oai-0104,Algebraic and complex geometry,A,hum-match-0050,hum-pred-0042|hum-pred-0233|hum-pred-0301,True,True
+oai-0106,Real and complex analysis,A,hum-match-0051,hum-pred-0071|hum-pred-0098|hum-pred-0112,True,True
+oai-0107,Theoretical computer science,B,hum-match-0052,hum-pred-0146|hum-pred-0168|hum-pred-0237,True,True
+oai-0109,Combinatorics,A,hum-match-0053,hum-pred-0283|hum-pred-0360,True,True
+oai-0114,Group theory,A,hum-match-0054,,True,False
+oai-0120,Theoretical computer science,A,hum-match-0055,hum-pred-0145,True,True
+oai-0126,Real and complex analysis,B,hum-match-0056,hum-pred-0175|hum-pred-0268,True,True
+oai-0131,Group theory,B,hum-match-0057,hum-pred-0021|hum-pred-0275|hum-pred-0340,True,True
+oai-0132,Real and complex analysis,B,hum-match-0058,hum-pred-0087|hum-pred-0191|hum-pred-0302,True,True
+oai-0136,Group theory,A,hum-match-0059,hum-pred-0179|hum-pred-0274|hum-pred-0281,True,True
+oai-0144,Algebra,B,hum-match-0060,hum-pred-0026|hum-pred-0045|hum-pred-0308,True,True
+oai-0148,Algebra,B,hum-match-0061,hum-pred-0034|hum-pred-0059|hum-pred-0064,True,True
+oai-0150,Algebraic and complex geometry,B,hum-match-0062,hum-pred-0105|hum-pred-0343,True,True
+oai-0151,Algebraic and complex geometry,A,,hum-pred-0031|hum-pred-0038,False,True
+oai-0153,Theoretical computer science,A,hum-match-0064,hum-pred-0238,True,True
+oai-0154,Theoretical computer science,B,hum-match-0065,hum-pred-0344,True,True
+oai-0155,Theoretical computer science,B,hum-match-0066,hum-pred-0160,True,True
+oai-0156,Theoretical computer science,B,hum-match-0067,hum-pred-0177,True,True
+oai-0164,Theoretical computer science,A,hum-match-0068,hum-pred-0318|hum-pred-0326|hum-pred-0328,True,True
+oai-0170,Functional analysis,A,hum-match-0069,hum-pred-0030|hum-pred-0296,True,True
+oai-0171,Real and complex analysis,A,hum-match-0070,hum-pred-0107|hum-pred-0178|hum-pred-0290,True,True
+oai-0172,Theoretical computer science,B,hum-match-0071,hum-pred-0066|hum-pred-0130|hum-pred-0307,True,True
+oai-0175,Operator algebras,B,hum-match-0072,hum-pred-0068,True,True
+oai-0178,Theoretical computer science,B,hum-match-0073,hum-pred-0182,True,True
+oai-0179,Functional analysis,A,hum-match-0074,hum-pred-0011,True,True
+oai-0186,Number theory,A,hum-match-0075,hum-pred-0270,True,True
+oai-0190,Operator algebras,A,hum-match-0076,hum-pred-0097|hum-pred-0260|hum-pred-0315,True,True
+oai-0193,Real and complex analysis,A,hum-match-0077,hum-pred-0071,True,True
+oai-0201,Mathematical logic,B,hum-match-0078,hum-pred-0014|hum-pred-0033|hum-pred-0350,True,True
+oai-0202,Theoretical computer science,A,hum-match-0079,,True,False
+oai-0203,Mathematical physics,A,hum-match-0080,hum-pred-0009|hum-pred-0070|hum-pred-0333,True,True
+oai-0208,Probability and statistical mechanics,A,hum-match-0081,hum-pred-0065|hum-pred-0081|hum-pred-0111,True,True
+oai-0209,Theoretical computer science,B,hum-match-0082,hum-pred-0002|hum-pred-0061,True,True
+oai-0212,Probability and statistical mechanics,B,hum-match-0083,hum-pred-0084|hum-pred-0119|hum-pred-0134,True,True
+oai-0229,Functional analysis,B,hum-match-0084,hum-pred-0073|hum-pred-0074|hum-pred-0092,True,True
+oai-0232,Probability and statistical mechanics,B,hum-match-0085,hum-pred-0076,True,True
+oai-0233,Probability and statistical mechanics,B,hum-match-0086,hum-pred-0044|hum-pred-0067|hum-pred-0149,True,True
+oai-0236,Probability and statistical mechanics,A,hum-match-0087,hum-pred-0046|hum-pred-0094|hum-pred-0135,True,True
+oai-0252,Functional analysis,B,hum-match-0088,hum-pred-0030|hum-pred-0296,True,True
+oai-0253,Probability and statistical mechanics,A,hum-match-0089,hum-pred-0086|hum-pred-0100|hum-pred-0102,True,True
+oai-0264,Theoretical computer science,A,hum-match-0090,hum-pred-0156|hum-pred-0204|hum-pred-0304,True,True
+oai-0275,Theoretical computer science,B,hum-match-0091,hum-pred-0004|hum-pred-0185|hum-pred-0196,True,True
+oai-0281,Theoretical computer science,B,hum-match-0092,,True,False
+oai-0284,Functional analysis,A,hum-match-0093,hum-pred-0016|hum-pred-0025|hum-pred-0051,True,True
+oai-0291,Probability and statistical mechanics,B,hum-match-0094,,True,False
+oai-0310,Theoretical computer science,B,hum-match-0095,hum-pred-0238,True,True
+oai-0312,Functional analysis,B,hum-match-0096,,True,False
+oai-0330,Mathematical physics,B,hum-match-0097,hum-pred-0032|hum-pred-0147|hum-pred-0278,True,True
+oai-0338,Differential geometry,B,hum-match-0098,hum-pred-0089|hum-pred-0139|hum-pred-0241,True,True
+oai-0340,Partial differential equations,B,hum-match-0099,hum-pred-0244|hum-pred-0284,True,True
+oai-0349,Theoretical computer science,A,hum-match-0100,hum-pred-0058|hum-pred-0206|hum-pred-0225,True,True
+oai-0350,Group theory,A,hum-match-0101,hum-pred-0028|hum-pred-0029|hum-pred-0132,True,True
+oai-0358,Functional analysis,B,hum-match-0102,hum-pred-0051|hum-pred-0148,True,True
+oai-0364,Combinatorics,A,hum-match-0103,hum-pred-0091,True,True
+oai-0365,Number theory,B,hum-match-0104,hum-pred-0128|hum-pred-0309,True,True
+oai-0372,Convex and metric geometry,B,hum-match-0105,hum-pred-0143|hum-pred-0205,True,True
+oai-0376,Functional analysis,A,hum-match-0106,hum-pred-0011|hum-pred-0027|hum-pred-0353,True,True
+oai-0377,Real and complex analysis,A,hum-match-0107,,True,False
+oai-0387,Theoretical computer science,A,hum-match-0108,hum-pred-0236,True,True
+oai-0389,Algebraic and complex geometry,B,hum-match-0109,hum-pred-0013|hum-pred-0035|hum-pred-0057,True,True
+oai-0392,Theoretical computer science,A,hum-match-0110,hum-pred-0099|hum-pred-0282|hum-pred-0334,True,True
+oai-0397,Functional analysis,A,hum-match-0111,hum-pred-0030|hum-pred-0051|hum-pred-0364,True,True
+oai-0398,Functional analysis,B,hum-match-0112,hum-pred-0030|hum-pred-0051,True,True
+oai-0399,Functional analysis,B,hum-match-0113,hum-pred-0030|hum-pred-0364,True,True
+oai-0407,Algebraic and complex geometry,A,hum-match-0114,hum-pred-0012|hum-pred-0072|hum-pred-0289,True,True
+oai-0410,Theoretical computer science,A,hum-match-0115,hum-pred-0131,True,True
+oai-0416,Functional analysis,A,hum-match-0116,,True,False
+oai-0417,Partial differential equations,A,hum-match-0117,,True,False
+oai-0437,Theoretical computer science,B,hum-match-0118,,True,False
+oai-0438,Theoretical computer science,B,hum-match-0119,hum-pred-0206|hum-pred-0316,True,True
+oai-0439,Convex and metric geometry,B,hum-match-0120,hum-pred-0250|hum-pred-0335|hum-pred-0365,True,True
+oai-0440,Convex and metric geometry,A,hum-match-0121,hum-pred-0203,True,True
+oai-0444,Theoretical computer science,B,hum-match-0122,hum-pred-0197|hum-pred-0277|hum-pred-0371,True,True
+oai-0448,Combinatorics,A,hum-match-0123,hum-pred-0291|hum-pred-0305|hum-pred-0369,True,True
+oai-0457,Theoretical computer science,B,hum-match-0124,hum-pred-0282|hum-pred-0294|hum-pred-0323,True,True
+oai-0458,Differential geometry,B,hum-match-0125,hum-pred-0052|hum-pred-0202|hum-pred-0243,True,True
+oai-0463,Mathematical physics,A,hum-match-0126,hum-pred-0024|hum-pred-0354|hum-pred-0357,True,True
+oai-0464,Theoretical computer science,A,hum-match-0127,hum-pred-0090|hum-pred-0118|hum-pred-0334,True,True
+oai-0471,Algebra,A,hum-match-0128,hum-pred-0212|hum-pred-0269|hum-pred-0368,True,True
+oai-0474,Combinatorics,A,hum-match-0129,,True,False
+oai-0488,Theoretical computer science,A,hum-match-0130,hum-pred-0337|hum-pred-0363,True,True
+oai-0493,Mathematical physics,B,hum-match-0131,hum-pred-0024|hum-pred-0040|hum-pred-0357,True,True
+oai-0495,Operator algebras,A,hum-match-0132,hum-pred-0036|hum-pred-0103|hum-pred-0221,True,True
+oai-0499,Theoretical computer science,A,hum-match-0133,hum-pred-0323|hum-pred-0334|hum-pred-0347,True,True
+oai-0500,Real and complex analysis,B,hum-match-0134,hum-pred-0108|hum-pred-0195|hum-pred-0228,True,True
+oai-0502,Mathematical logic,A,hum-match-0135,hum-pred-0285,True,True
+oai-0504,Probability and statistical mechanics,A,hum-match-0136,hum-pred-0081|hum-pred-0084|hum-pred-0297,True,True
+oai-0513,Mathematical physics,A,hum-match-0137,hum-pred-0017|hum-pred-0023,True,True
+oai-0515,Theoretical computer science,A,hum-match-0138,hum-pred-0264,True,True
+oai-0521,Number theory,B,hum-match-0139,hum-pred-0288|hum-pred-0361,True,True
+oai-0525,Theoretical computer science,B,hum-match-0140,,True,False
+oai-0527,Theoretical computer science,A,hum-match-0141,hum-pred-0047|hum-pred-0299|hum-pred-0336,True,True
+oai-0528,Mathematical logic,B,hum-match-0142,,True,False
+oai-0532,Differential geometry,A,hum-match-0143,hum-pred-0052|hum-pred-0243|hum-pred-0261,True,True
+oai-0542,Number theory,B,hum-match-0144,hum-pred-0085|hum-pred-0153|hum-pred-0220,True,True
+oai-0545,Theoretical computer science,A,hum-match-0145,hum-pred-0236,True,True
+oai-0547,Probability and statistical mechanics,B,hum-match-0146,hum-pred-0188|hum-pred-0234|hum-pred-0276,True,True
+oai-0552,Theoretical computer science,B,hum-match-0147,hum-pred-0142,True,True
+oai-0554,Convex and metric geometry,B,hum-match-0148,hum-pred-0321,True,True
+oai-0555,Theoretical computer science,B,hum-match-0149,hum-pred-0063|hum-pred-0201|hum-pred-0265,True,True
+oai-0557,Theoretical computer science,B,hum-match-0150,hum-pred-0095|hum-pred-0282|hum-pred-0334,True,True
+oai-0558,Theoretical computer science,A,hum-match-0151,,True,False
+oai-0559,Algebraic and complex geometry,A,hum-match-0152,hum-pred-0162|hum-pred-0345,True,True
+oai-0561,Convex and metric geometry,B,hum-match-0153,hum-pred-0114|hum-pred-0198|hum-pred-0271,True,True
+oai-0562,Combinatorics,B,hum-match-0154,hum-pred-0366,True,True
+oai-0564,Differential geometry,A,hum-match-0155,hum-pred-0093|hum-pred-0110|hum-pred-0133,True,True
+oai-0577,Algebra,A,hum-match-0156,hum-pred-0127|hum-pred-0140|hum-pred-0209,True,True
+oai-0583,Number theory,B,hum-match-0157,hum-pred-0007|hum-pred-0150|hum-pred-0312,True,True
+oai-0586,Convex and metric geometry,B,hum-match-0158,hum-pred-0370,True,True
+oai-0587,Combinatorics,A,hum-match-0159,hum-pred-0106|hum-pred-0258|hum-pred-0358,True,True
+oai-0588,Theoretical computer science,B,hum-match-0160,hum-pred-0182,True,True
+oai-0589,Theoretical computer science,B,hum-match-0161,hum-pred-0206,True,True
+oai-0590,Real and complex analysis,B,hum-match-0162,hum-pred-0310|hum-pred-0313|hum-pred-0320,True,True
+oai-0591,Convex and metric geometry,A,hum-match-0163,hum-pred-0082|hum-pred-0116|hum-pred-0174,True,True
+oai-0596,Topology,A,hum-match-0164,hum-pred-0183|hum-pred-0292|hum-pred-0317,True,True
+oai-0603,Operator algebras,B,hum-match-0165,hum-pred-0247,True,True
+oai-0609,Mathematical logic,B,hum-match-0166,hum-pred-0349,True,True
+oai-0613,Number theory,A,hum-match-0167,hum-pred-0172|hum-pred-0173|hum-pred-0314,True,True
+oai-0624,Partial differential equations,B,hum-match-0168,hum-pred-0136|hum-pred-0166,True,True
+oai-0625,Theoretical computer science,A,hum-match-0169,hum-pred-0125|hum-pred-0316,True,True
+oai-0630,Combinatorics,B,hum-match-0170,hum-pred-0259|hum-pred-0342,True,True
+oai-0631,Functional analysis,A,hum-match-0171,hum-pred-0104|hum-pred-0300,True,True
+oai-0633,Functional analysis,B,hum-match-0172,hum-pred-0073|hum-pred-0092,True,True
+oai-0638,Combinatorics,B,hum-match-0173,,True,False
+oai-0639,Combinatorics,B,hum-match-0174,hum-pred-0184|hum-pred-0186|hum-pred-0226,True,True
+oai-0643,Dynamical systems and ergodic theory,A,hum-match-0175,hum-pred-0194|hum-pred-0280|hum-pred-0293,True,True
+oai-0659,Convex and metric geometry,B,hum-match-0176,hum-pred-0224|hum-pred-0251|hum-pred-0325,True,True
+oai-0660,Theoretical computer science,A,hum-match-0177,hum-pred-0329,True,True
+oai-0661,Theoretical computer science,B,hum-match-0178,,True,False
+oai-0664,Theoretical computer science,A,hum-match-0179,hum-pred-0004,True,True
+oai-0665,Real and complex analysis,A,hum-match-0180,hum-pred-0165|hum-pred-0257|hum-pred-0263,True,True
+oai-0676,Algebraic and complex geometry,A,hum-match-0181,hum-pred-0037|hum-pred-0088|hum-pred-0214,True,True
+oai-0680,Combinatorics,A,hum-match-0182,hum-pred-0091|hum-pred-0330|hum-pred-0344,True,True
+oai-0682,Probability and statistical mechanics,A,hum-match-0183,hum-pred-0210|hum-pred-0211|hum-pred-0235,True,True
+oai-0688,Combinatorics,B,hum-match-0184,hum-pred-0015|hum-pred-0219|hum-pred-0254,True,True
+oai-0689,Convex and metric geometry,A,hum-match-0185,hum-pred-0338,True,True
+oai-0690,Operator algebras,A,hum-match-0186,hum-pred-0115|hum-pred-0144|hum-pred-0187,True,True
+oai-0695,Combinatorics,B,hum-match-0187,hum-pred-0141|hum-pred-0324,True,True
+oai-0698,Group theory,B,hum-match-0188,hum-pred-0129|hum-pred-0159|hum-pred-0164,True,True
+oai-0699,Mathematical physics,B,hum-match-0189,hum-pred-0230|hum-pred-0231|hum-pred-0287,True,True
+oai-0701,Operator algebras,B,hum-match-0190,hum-pred-0126|hum-pred-0169|hum-pred-0348,True,True
+oai-0711,Differential geometry,B,hum-match-0191,hum-pred-0002,True,True
+oai-0712,Algebraic and complex geometry,B,hum-match-0192,hum-pred-0005|hum-pred-0096|hum-pred-0286,True,True
+oai-0721,Number theory,A,hum-match-0193,,True,False
+oai-0729,Group theory,B,hum-match-0194,hum-pred-0069|hum-pred-0120|hum-pred-0123,True,True
+oai-0732,Algebraic and complex geometry,B,hum-match-0195,hum-pred-0008|hum-pred-0083|hum-pred-0242,True,True
+oai-0738,Theoretical computer science,A,hum-match-0196,hum-pred-0327,True,True
+oai-0746,Differential geometry,A,hum-match-0197,hum-pred-0189|hum-pred-0200|hum-pred-0245,True,True
+oai-0755,Group theory,A,hum-match-0198,hum-pred-0113|hum-pred-0217,True,True
+oai-0756,Algebraic and complex geometry,B,hum-match-0199,hum-pred-0101|hum-pred-0192|hum-pred-0252,True,True
+oai-0760,Dynamical systems and ergodic theory,B,hum-match-0200,,True,False

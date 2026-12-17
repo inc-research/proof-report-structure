@@ -1,0 +1,29 @@
+paper,paper_human,discipline,strict_discipline,words,openai,openai_human,openai_words,openai_family,length_ratio
+ant-001,hum-match-0001,Theoretical computer science,True,25521,oai-0438,hum-match-0119,23495,105,1.09
+ant-001,hum-match-0001,Theoretical computer science,True,25521,oai-0552,hum-match-0147,23186,380,1.1
+ant-002,hum-match-0002,Theoretical computer science,True,38476,oai-0202,hum-match-0079,36485,379,1.05
+ant-002,hum-match-0002,Theoretical computer science,True,38476,oai-0275,hum-match-0091,40765,379,1.06
+ant-003,hum-match-0003,Mathematical physics,True,56652,oai-0019,hum-match-0024,6006,269,9.43
+ant-003,hum-match-0003,Mathematical physics,True,56652,oai-0330,hum-match-0097,10651,263,5.32
+ant-004,hum-match-0004,Mathematical physics,True,15343,oai-0463,hum-match-0126,6278,274,2.44
+ant-004,hum-match-0004,Mathematical physics,True,15343,oai-0493,hum-match-0131,8694,274,1.76
+goo-001,hum-match-0005,Game theory and algorithms,False,12518,oai-0017,hum-match-0023,13521,102,1.08
+goo-001,hum-match-0005,Game theory and algorithms,False,12518,oai-0545,hum-match-0145,13324,107,1.06
+goo-002,hum-match-0006,Game theory and algorithms,False,5016,oai-0387,hum-match-0108,4073,107,1.23
+goo-002,hum-match-0006,Game theory and algorithms,False,5016,oai-0410,hum-match-0115,5773,117,1.15
+goo-003,hum-match-0007,Theoretical computer science,True,22951,oai-0438,hum-match-0119,23495,105,1.02
+goo-003,hum-match-0007,Theoretical computer science,True,22951,oai-0552,hum-match-0147,23186,380,1.01
+goo-004,hum-match-0008,Theoretical computer science,True,14711,oai-0154,hum-match-0065,15650,379,1.06
+goo-004,hum-match-0008,Theoretical computer science,True,14711,oai-0264,hum-match-0090,15858,113,1.08
+goo-005,hum-match-0009,Theoretical computer science,True,15945,oai-0310,hum-match-0095,16724,130,1.05
+goo-005,hum-match-0009,Theoretical computer science,True,15945,oai-0660,hum-match-0177,17251,379,1.08
+goo-006,hum-match-0010,Game theory and algorithms,False,12039,oai-0153,hum-match-0064,12218,130,1.01
+goo-006,hum-match-0010,Game theory and algorithms,False,12039,oai-0738,hum-match-0196,11996,,1.0
+goo-007,hum-match-0011,Theoretical computer science,True,18437,oai-0499,hum-match-0133,18481,140,1.0
+goo-007,hum-match-0011,Theoretical computer science,True,18437,oai-0661,hum-match-0178,18749,379,1.02
+goo-008,hum-match-0012,Theoretical computer science,True,11703,oai-0120,hum-match-0055,10681,118,1.1
+goo-008,hum-match-0012,Theoretical computer science,True,11703,oai-0464,hum-match-0127,10707,140,1.09
+goo-009,hum-match-0013,Game theory and algorithms,False,13862,oai-0392,hum-match-0110,14258,140,1.03
+goo-009,hum-match-0013,Game theory and algorithms,False,13862,oai-0488,hum-match-0130,14403,104,1.04
+goo-010,hum-match-0014,Learning theory,False,10286,oai-0444,hum-match-0122,9068,116,1.13
+goo-010,hum-match-0014,Learning theory,False,10286,oai-0589,hum-match-0161,9263,102,1.11

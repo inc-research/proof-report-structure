@@ -1,0 +1,58 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Word class check</title>
+<style>
+body{font:17px/1.6 Georgia,serif;max-width:780px;margin:0 auto;padding:20px;color:#1b1b1b;background:#fff}
+h1,button,#bar,summary,table,.lab{font-family:system-ui,sans-serif}h1{font-size:22px;margin:0 0 8px}
+#bar{display:flex;gap:14px;align-items:center;flex-wrap:wrap;font-size:14px;color:#555;margin:10px 0}
+#ctx{border:1px solid #ccc;border-radius:8px;padding:18px;min-height:150px}
+mark{background:#ffe08a;font-weight:700;padding:1px 4px;border-radius:3px}
+.f{font:italic 13px system-ui,sans-serif;color:#667;background:#eef0f4;border-radius:3px;padding:0 5px}
+#btn{display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:8px;margin:14px 0}
+button{font-size:15px;padding:10px;border:1px solid #999;border-radius:6px;background:#f7f7f7;color:#1b1b1b;cursor:pointer;text-align:left}
+button:focus-visible{outline:3px solid #1a5fb4}button.a{background:#1a5fb4;color:#fff}button.b{background:#cfe1f7;border-color:#1a5fb4}
+kbd{font:12px ui-monospace,monospace;border:1px solid #bbb;border-radius:3px;padding:0 4px;background:#fff;color:#333;margin-right:6px}
+table{border-collapse:collapse;font-size:14px;width:100%}td{border-top:1px solid #ddd;padding:6px;vertical-align:top}.lab{font-size:14px;color:#555}
+.nav{display:flex;gap:8px;flex-wrap:wrap}
+</style></head><body>
+<h1>Which word class is the highlighted word?</h1>
+<details id="guide"><summary>Guide: read before you start</summary>
+<p>Judge the word by its job <b>in this sentence</b>. Choose one class. If a second is just as defensible, hold <kbd>Shift</kbd> while you choose it, or switch on “Second answer”. Formulas are shown as <i class="f">formula</i>. Try not to guess who wrote the text.</p>
+<table>
+<tr><td><b>Noun</b></td><td>proof, map, integer. Also “Lemma” or “Theorem” in “Lemma 3”, with proper noun as the second answer.</td></tr>
+<tr><td><b>Proper noun</b></td><td>names: Hilbert, Banach, Paris. Also a lone letter used as a name (“the group G”).</td></tr>
+<tr><td><b>Verb</b></td><td>every form, helpers included: is, has, can, let, shows, bounded (in “is bounded by”).</td></tr>
+<tr><td><b>Adjective</b></td><td>finite, such, following, same, first. For an -ed or -ing word before a noun (“bounded set”), adjective; add verb if it could be either.</td></tr>
+<tr><td><b>Adverb</b></td><td>then, thus, hence, also, only, very, uniformly, how.</td></tr>
+<tr><td><b>Determiner</b></td><td>the, a, every, each, some, any, no; “this” and “which” directly before a noun.</td></tr>
+<tr><td><b>Pronoun</b></td><td>we, it, its, our, there (“there is”), one; “this”, “that” and “which” standing alone.</td></tr>
+<tr><td><b>Adposition</b></td><td>of, in, by, for, with, over, as (“as a sum”).</td></tr>
+<tr><td><b>Conjunction</b></td><td>and, or, but; and words opening a clause: if, because, since, while, when, where, that (“we show that …”).</td></tr>
+<tr><td><b>Number</b></td><td>two, 12, 3.1, also inside citations or labels.</td></tr>
+<tr><td><b>Other</b></td><td>“not”; “to” before a verb; possessive ’s; symbols; foreign words.</td></tr>
+<tr><td><b>Cannot judge</b></td><td>broken text, or you really cannot tell.</td></tr></table></details>
+<div id="bar"><span id="pos"></span><span id="done"></span><label>Set <select id="set"></select></label></div>
+<div id="ctx" aria-live="polite"></div>
+<div id="btn"></div>
+<div class="nav"><button id="back">← Back</button><button id="next">Next →</button><button id="two" aria-pressed="false">Second answer: off</button><button id="save">Save answers to a file</button><button id="open">Load a saved file</button><input id="file" type="file" accept=".json" hidden></div>
+<p class="lab" id="msg">Your answers are kept in this browser as you go. Save a file at the end of each sitting.</p>
+<script>
+const I=/*ITEMS*/[],C=[['n','Noun','NOUN'],['p','Proper noun','PROPN'],['v','Verb','VERB'],['j','Adjective','ADJ'],['a','Adverb','ADV'],['d','Determiner','DET'],['r','Pronoun','PRON'],['i','Adposition','ADP'],['c','Conjunction','CONJ'],['m','Number','NUM'],['o','Other','OTHER'],['x','Cannot judge','SKIP']];
+const $=q=>document.getElementById(q),KEY='wb-tagger-20261216';let A={},k=0,two=false;
+try{A=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+const say=t=>$('msg').textContent=t;
+function keep(){try{localStorage.setItem(KEY,JSON.stringify(A))}catch(e){say('This browser is not keeping answers. Save a file before you close the page.')}}
+C.forEach(([h,l,v])=>{const b=document.createElement('button');b.dataset.v=v;b.innerHTML=`<kbd>${h}</kbd>${l}`;b.onclick=e=>pick(v,e.shiftKey||two);$('btn').append(b)});
+[...new Set(I.map(x=>x.s))].forEach(s=>$('set').add(new Option(s,s)));
+function draw(){const x=I[k],a=A[x.n]||{};$('ctx').innerHTML=x.t;$('pos').textContent=`Word ${k+1} of ${I.length}`;$('done').textContent=`${Object.keys(A).length} marked`;$('set').value=x.s;
+document.querySelectorAll('#btn button').forEach(b=>b.className=b.dataset.v===a.first?'a':b.dataset.v===a.second?'b':'')}
+function pick(v,second){const n=I[k].n;if(second){if(!A[n])return say('Choose a first answer before the second.');if(A[n].first===v||A[n].first==='SKIP'||v==='SKIP')return;A[n].second=A[n].second===v?'':v;setTwo(false);keep();draw();return}
+A[n]={first:v,second:''};keep();draw()}
+function setTwo(t){two=t;$('two').textContent='Second answer: '+(t?'on':'off');$('two').setAttribute('aria-pressed',t);$('two').className=t?'b':''}
+function go(d){k=Math.min(I.length-1,Math.max(0,k+d));setTwo(false);draw()}
+$('back').onclick=()=>go(-1);$('next').onclick=()=>go(1);$('two').onclick=()=>setTwo(!two);
+$('set').onchange=e=>{k=I.findIndex(x=>x.s==e.target.value);draw();e.target.blur()};
+$('save').onclick=()=>{const u=URL.createObjectURL(new Blob([JSON.stringify({sample:KEY,saved:new Date().toISOString(),answers:A},null,1)],{type:'application/json'}));const a=document.createElement('a');a.href=u;a.download='tagger_answers.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000);say('Saved as tagger_answers.json in your downloads.')};
+$('open').onclick=()=>$('file').click();
+$('file').onchange=async e=>{try{const j=JSON.parse(await e.target.files[0].text());if(j.sample!==KEY)throw 0;A={...A,...j.answers};keep();draw();say('Loaded.')}catch(_){say('That file does not belong to this sample.')}e.target.value=''};
+document.onkeydown=e=>{if(e.ctrlKey||e.metaKey||e.altKey||e.target.tagName==='SELECT')return;const h=e.key.toLowerCase(),c=C.find(x=>x[0]===h);if(c){pick(c[2],e.shiftKey||two);e.preventDefault()}else if(e.key==='ArrowRight'||(e.key==='Enter'&&e.target.tagName!=='BUTTON'&&e.target.tagName!=='SUMMARY'))go(1);else if(e.key==='ArrowLeft')go(-1)};
+const f=I.findIndex(x=>!A[x.n]);k=f<0?0:f;$('guide').open=!Object.keys(A).length;draw();
+</script></body></html>

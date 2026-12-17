@@ -1,0 +1,565 @@
+human,kind,discipline,linked_ai,halves,in_field
+hum-match-0001,human_matched,Theoretical computer science,ant-001,B,False
+hum-match-0002,human_matched,Theoretical computer science,ant-002,B,False
+hum-match-0003,human_matched,High-energy theory,ant-003,B,False
+hum-match-0004,human_matched,High-energy theory,ant-004,B,False
+hum-match-0005,human_matched,Game theory and algorithms,goo-001,B,False
+hum-match-0006,human_matched,Game theory and algorithms,goo-002,A,True
+hum-match-0007,human_matched,Theoretical computer science,goo-003,B,False
+hum-match-0008,human_matched,Theoretical computer science,goo-004,A,True
+hum-match-0009,human_matched,Theoretical computer science,goo-005,B,False
+hum-match-0010,human_matched,Game theory and algorithms,goo-006,B,False
+hum-match-0011,human_matched,Theoretical computer science,goo-007,A,True
+hum-match-0012,human_matched,Theoretical computer science,goo-008,A,True
+hum-match-0013,human_matched,Game theory and algorithms,goo-009,A,True
+hum-match-0014,human_matched,Learning theory,goo-010,A,True
+hum-match-0015,human_matched,Mathematical logic,oai-0002,A,True
+hum-match-0016,human_matched,Algebra,oai-0006,B,False
+hum-match-0017,human_matched,Algebra,oai-0009,A,True
+hum-match-0018,human_matched,Algebra,oai-0010,B,False
+hum-match-0019,human_matched,Combinatorics,oai-0012,A,True
+hum-match-0020,human_matched,Algebra,oai-0014,B,False
+hum-match-0021,human_matched,Combinatorics,oai-0015,B,False
+hum-match-0022,human_matched,Algebra,oai-0016,A,True
+hum-match-0023,human_matched,Theoretical computer science,oai-0017,A,True
+hum-match-0024,human_matched,Mathematical physics,oai-0019,A,True
+hum-match-0025,human_matched,Combinatorics,oai-0024,A,True
+hum-match-0026,human_matched,Convex and metric geometry,oai-0029,A,True
+hum-match-0027,human_matched,Theoretical computer science,oai-0032,A,True
+hum-match-0028,human_matched,Differential geometry,oai-0035,B,False
+hum-match-0029,human_matched,Differential geometry,oai-0037,A,True
+hum-match-0030,human_matched,Algebra,oai-0041,A,True
+hum-match-0031,human_matched,Combinatorics,oai-0044,A,True
+hum-match-0032,human_matched,Probability and statistical mechanics,oai-0047,B,False
+hum-match-0033,human_matched,Combinatorics,oai-0048,B,False
+hum-match-0034,human_matched,Operator algebras,oai-0049,A,True
+hum-match-0035,human_matched,Algebra,oai-0052,B,False
+hum-match-0036,human_matched,Differential geometry,oai-0053,A,True
+hum-match-0037,human_matched,Differential geometry,oai-0059,B,False
+hum-match-0038,human_matched,Functional analysis,oai-0062,A,True
+hum-match-0039,human_matched,Convex and metric geometry,oai-0065,B,False
+hum-match-0040,human_matched,Group theory,oai-0073,B,False
+hum-match-0041,human_matched,Combinatorics,oai-0075,B,False
+hum-match-0042,human_matched,Differential geometry,oai-0079,B,False
+hum-match-0043,human_matched,Combinatorics,oai-0080,B,False
+hum-match-0044,human_matched,Functional analysis,oai-0086,B,False
+hum-match-0045,human_matched,Convex and metric geometry,oai-0092,A,True
+hum-match-0046,human_matched,Combinatorics,oai-0094,A,True
+hum-match-0047,human_matched,Number theory,oai-0095,A,True
+hum-match-0048,human_matched,Probability and statistical mechanics,oai-0096,A,True
+hum-match-0049,human_matched,Convex and metric geometry,oai-0100,A,True
+hum-match-0050,human_matched,Algebraic and complex geometry,oai-0104,A,True
+hum-match-0051,human_matched,Real and complex analysis,oai-0106,A,True
+hum-match-0052,human_matched,Theoretical computer science,oai-0107,B,False
+hum-match-0053,human_matched,Combinatorics,oai-0109,A,True
+hum-match-0054,human_matched,Group theory,oai-0114,A,True
+hum-match-0055,human_matched,Theoretical computer science,oai-0120,A,True
+hum-match-0056,human_matched,Real and complex analysis,oai-0126,B,False
+hum-match-0057,human_matched,Group theory,oai-0131,B,False
+hum-match-0058,human_matched,Real and complex analysis,oai-0132,B,False
+hum-match-0059,human_matched,Group theory,oai-0136,A,True
+hum-match-0060,human_matched,Algebra,oai-0144,B,False
+hum-match-0061,human_matched,Algebra,oai-0148,B,False
+hum-match-0062,human_matched,Algebraic and complex geometry,oai-0150,B,False
+hum-match-0064,human_matched,Theoretical computer science,oai-0153,A,True
+hum-match-0065,human_matched,Theoretical computer science,oai-0154,B,False
+hum-match-0066,human_matched,Theoretical computer science,oai-0155,B,False
+hum-match-0067,human_matched,Theoretical computer science,oai-0156,B,False
+hum-match-0068,human_matched,Theoretical computer science,oai-0164,A,True
+hum-match-0069,human_matched,Functional analysis,oai-0170,A,True
+hum-match-0070,human_matched,Real and complex analysis,oai-0171,A,True
+hum-match-0071,human_matched,Theoretical computer science,oai-0172,B,False
+hum-match-0072,human_matched,Operator algebras,oai-0175,B,False
+hum-match-0073,human_matched,Theoretical computer science,oai-0178,B,False
+hum-match-0074,human_matched,Functional analysis,oai-0179,A,True
+hum-match-0075,human_matched,Number theory,oai-0186,A,True
+hum-match-0076,human_matched,Operator algebras,oai-0190,A,True
+hum-match-0077,human_matched,Real and complex analysis,oai-0193,A,True
+hum-match-0078,human_matched,Mathematical logic,oai-0201,B,False
+hum-match-0079,human_matched,Theoretical computer science,oai-0202,A,True
+hum-match-0080,human_matched,Mathematical physics,oai-0203,A,True
+hum-match-0081,human_matched,Probability and statistical mechanics,oai-0208,A,True
+hum-match-0082,human_matched,Theoretical computer science,oai-0209,B,False
+hum-match-0083,human_matched,Probability and statistical mechanics,oai-0212,B,False
+hum-match-0084,human_matched,Functional analysis,oai-0229,B,False
+hum-match-0085,human_matched,Probability and statistical mechanics,oai-0232,B,False
+hum-match-0086,human_matched,Probability and statistical mechanics,oai-0233,B,False
+hum-match-0087,human_matched,Probability and statistical mechanics,oai-0236,A,True
+hum-match-0088,human_matched,Functional analysis,oai-0252,B,False
+hum-match-0089,human_matched,Probability and statistical mechanics,oai-0253,A,True
+hum-match-0090,human_matched,Theoretical computer science,oai-0264,A,True
+hum-match-0091,human_matched,Theoretical computer science,oai-0275,B,False
+hum-match-0092,human_matched,Theoretical computer science,oai-0281,B,False
+hum-match-0093,human_matched,Functional analysis,oai-0284,A,True
+hum-match-0094,human_matched,Probability and statistical mechanics,oai-0291,B,False
+hum-match-0095,human_matched,Theoretical computer science,oai-0310,B,False
+hum-match-0096,human_matched,Functional analysis,oai-0312,B,False
+hum-match-0097,human_matched,Mathematical physics,oai-0330,B,False
+hum-match-0098,human_matched,Differential geometry,oai-0338,B,False
+hum-match-0099,human_matched,Partial differential equations,oai-0340,B,False
+hum-match-0100,human_matched,Theoretical computer science,oai-0349,A,True
+hum-match-0101,human_matched,Group theory,oai-0350,A,True
+hum-match-0102,human_matched,Functional analysis,oai-0358,B,False
+hum-match-0103,human_matched,Combinatorics,oai-0364,A,True
+hum-match-0104,human_matched,Number theory,oai-0365,B,False
+hum-match-0105,human_matched,Convex and metric geometry,oai-0372,B,False
+hum-match-0106,human_matched,Functional analysis,oai-0376,A,True
+hum-match-0107,human_matched,Real and complex analysis,oai-0377,A,True
+hum-match-0108,human_matched,Theoretical computer science,oai-0387,A,True
+hum-match-0109,human_matched,Algebraic and complex geometry,oai-0389,B,False
+hum-match-0110,human_matched,Theoretical computer science,oai-0392,A,True
+hum-match-0111,human_matched,Functional analysis,oai-0397,A,True
+hum-match-0112,human_matched,Functional analysis,oai-0398,B,False
+hum-match-0113,human_matched,Functional analysis,oai-0399,B,False
+hum-match-0114,human_matched,Algebraic and complex geometry,oai-0407,A,True
+hum-match-0115,human_matched,Theoretical computer science,oai-0410,A,True
+hum-match-0116,human_matched,Functional analysis,oai-0416,A,True
+hum-match-0117,human_matched,Partial differential equations,oai-0417,A,True
+hum-match-0118,human_matched,Theoretical computer science,oai-0437,B,False
+hum-match-0119,human_matched,Theoretical computer science,oai-0438,B,False
+hum-match-0120,human_matched,Convex and metric geometry,oai-0439,B,False
+hum-match-0121,human_matched,Convex and metric geometry,oai-0440,A,True
+hum-match-0122,human_matched,Theoretical computer science,oai-0444,B,False
+hum-match-0123,human_matched,Combinatorics,oai-0448,A,True
+hum-match-0124,human_matched,Theoretical computer science,oai-0457,B,False
+hum-match-0125,human_matched,Differential geometry,oai-0458,B,False
+hum-match-0126,human_matched,Mathematical physics,oai-0463,A,True
+hum-match-0127,human_matched,Theoretical computer science,oai-0464,A,True
+hum-match-0128,human_matched,Algebra,oai-0471,A,True
+hum-match-0129,human_matched,Combinatorics,oai-0474,A,True
+hum-match-0130,human_matched,Theoretical computer science,oai-0488,A,True
+hum-match-0131,human_matched,Mathematical physics,oai-0493,B,False
+hum-match-0132,human_matched,Operator algebras,oai-0495,A,True
+hum-match-0133,human_matched,Theoretical computer science,oai-0499,A,True
+hum-match-0134,human_matched,Real and complex analysis,oai-0500,B,False
+hum-match-0135,human_matched,Mathematical logic,oai-0502,A,True
+hum-match-0136,human_matched,Probability and statistical mechanics,oai-0504,A,True
+hum-match-0137,human_matched,Mathematical physics,oai-0513,A,True
+hum-match-0138,human_matched,Theoretical computer science,oai-0515,A,True
+hum-match-0139,human_matched,Number theory,oai-0521,B,False
+hum-match-0140,human_matched,Theoretical computer science,oai-0525,B,False
+hum-match-0141,human_matched,Theoretical computer science,oai-0527,A,True
+hum-match-0142,human_matched,Mathematical logic,oai-0528,B,False
+hum-match-0143,human_matched,Differential geometry,oai-0532,A,True
+hum-match-0144,human_matched,Number theory,oai-0542,B,False
+hum-match-0145,human_matched,Theoretical computer science,oai-0545,A,True
+hum-match-0146,human_matched,Probability and statistical mechanics,oai-0547,B,False
+hum-match-0147,human_matched,Theoretical computer science,oai-0552,B,False
+hum-match-0148,human_matched,Convex and metric geometry,oai-0554,B,False
+hum-match-0149,human_matched,Theoretical computer science,oai-0555,B,False
+hum-match-0150,human_matched,Theoretical computer science,oai-0557,B,False
+hum-match-0151,human_matched,Theoretical computer science,oai-0558,A,True
+hum-match-0152,human_matched,Algebraic and complex geometry,oai-0559,A,True
+hum-match-0153,human_matched,Convex and metric geometry,oai-0561,B,False
+hum-match-0154,human_matched,Combinatorics,oai-0562,B,False
+hum-match-0155,human_matched,Differential geometry,oai-0564,A,True
+hum-match-0156,human_matched,Algebra,oai-0577,A,True
+hum-match-0157,human_matched,Number theory,oai-0583,B,False
+hum-match-0158,human_matched,Convex and metric geometry,oai-0586,B,False
+hum-match-0159,human_matched,Combinatorics,oai-0587,A,True
+hum-match-0160,human_matched,Theoretical computer science,oai-0588,B,False
+hum-match-0161,human_matched,Theoretical computer science,oai-0589,B,False
+hum-match-0162,human_matched,Real and complex analysis,oai-0590,B,False
+hum-match-0163,human_matched,Convex and metric geometry,oai-0591,A,True
+hum-match-0164,human_matched,Topology,oai-0596,A,True
+hum-match-0165,human_matched,Operator algebras,oai-0603,B,False
+hum-match-0166,human_matched,Mathematical logic,oai-0609,B,False
+hum-match-0167,human_matched,Number theory,oai-0613,A,True
+hum-match-0168,human_matched,Partial differential equations,oai-0624,B,False
+hum-match-0169,human_matched,Theoretical computer science,oai-0625,A,True
+hum-match-0170,human_matched,Combinatorics,oai-0630,B,False
+hum-match-0171,human_matched,Functional analysis,oai-0631,A,True
+hum-match-0172,human_matched,Functional analysis,oai-0633,B,False
+hum-match-0173,human_matched,Combinatorics,oai-0638,B,False
+hum-match-0174,human_matched,Combinatorics,oai-0639,B,False
+hum-match-0175,human_matched,Dynamical systems and ergodic theory,oai-0643,A,True
+hum-match-0176,human_matched,Convex and metric geometry,oai-0659,B,False
+hum-match-0177,human_matched,Theoretical computer science,oai-0660,A,True
+hum-match-0178,human_matched,Theoretical computer science,oai-0661,B,False
+hum-match-0179,human_matched,Theoretical computer science,oai-0664,A,True
+hum-match-0180,human_matched,Real and complex analysis,oai-0665,A,True
+hum-match-0181,human_matched,Algebraic and complex geometry,oai-0676,A,True
+hum-match-0182,human_matched,Combinatorics,oai-0680,A,True
+hum-match-0183,human_matched,Probability and statistical mechanics,oai-0682,A,True
+hum-match-0184,human_matched,Combinatorics,oai-0688,B,False
+hum-match-0185,human_matched,Convex and metric geometry,oai-0689,A,True
+hum-match-0186,human_matched,Operator algebras,oai-0690,A,True
+hum-match-0187,human_matched,Combinatorics,oai-0695,B,False
+hum-match-0188,human_matched,Group theory,oai-0698,B,False
+hum-match-0189,human_matched,Mathematical physics,oai-0699,B,False
+hum-match-0190,human_matched,Operator algebras,oai-0701,B,False
+hum-match-0191,human_matched,Differential geometry,oai-0711,B,False
+hum-match-0192,human_matched,Algebraic and complex geometry,oai-0712,B,False
+hum-match-0193,human_matched,Number theory,oai-0721,A,True
+hum-match-0194,human_matched,Group theory,oai-0729,B,False
+hum-match-0195,human_matched,Algebraic and complex geometry,oai-0732,B,False
+hum-match-0196,human_matched,Theoretical computer science,oai-0738,A,True
+hum-match-0197,human_matched,Differential geometry,oai-0746,A,True
+hum-match-0198,human_matched,Group theory,oai-0755,A,True
+hum-match-0199,human_matched,Algebraic and complex geometry,oai-0756,B,False
+hum-match-0200,human_matched,Dynamical systems and ergodic theory,oai-0760,B,False
+hum-pred-0001,human_pred,,oai-0002,A,True
+hum-pred-0002,human_pred,,oai-0209|oai-0711,B,False
+hum-pred-0004,human_pred,,oai-0275|oai-0664,AB,False
+hum-pred-0005,human_pred,,oai-0712,B,False
+hum-pred-0006,human_pred,,oai-0037,A,True
+hum-pred-0007,human_pred,,oai-0583,B,False
+hum-pred-0008,human_pred,,oai-0732,B,False
+hum-pred-0009,human_pred,,oai-0203,A,True
+hum-pred-0010,human_pred,,oai-0059,B,False
+hum-pred-0011,human_pred,,oai-0179|oai-0376,A,True
+hum-pred-0012,human_pred,,oai-0407,A,True
+hum-pred-0013,human_pred,,oai-0389,B,False
+hum-pred-0014,human_pred,,oai-0201,B,False
+hum-pred-0015,human_pred,,oai-0688,B,False
+hum-pred-0016,human_pred,,oai-0284,A,True
+hum-pred-0017,human_pred,,oai-0513,A,True
+hum-pred-0018,human_pred,,oai-0014,B,False
+hum-pred-0019,human_pred,,oai-0047|oai-0096,AB,False
+hum-pred-0020,human_pred,,oai-0047|oai-0096,AB,False
+hum-pred-0021,human_pred,,oai-0131,B,False
+hum-pred-0022,human_pred,,oai-0079,B,False
+hum-pred-0023,human_pred,,oai-0513,A,True
+hum-pred-0024,human_pred,,oai-0463|oai-0493,AB,False
+hum-pred-0025,human_pred,,oai-0284,A,True
+hum-pred-0026,human_pred,,oai-0144,B,False
+hum-pred-0027,human_pred,,oai-0376,A,True
+hum-pred-0028,human_pred,,oai-0350,A,True
+hum-pred-0029,human_pred,,oai-0350,A,True
+hum-pred-0030,human_pred,,oai-0170|oai-0252|oai-0397|oai-0398|oai-0399,AB,False
+hum-pred-0031,human_pred,,oai-0151,A,True
+hum-pred-0032,human_pred,,oai-0330,B,False
+hum-pred-0033,human_pred,,oai-0201,B,False
+hum-pred-0034,human_pred,,oai-0148,B,False
+hum-pred-0035,human_pred,,oai-0389,B,False
+hum-pred-0036,human_pred,,oai-0495,A,True
+hum-pred-0037,human_pred,,oai-0676,A,True
+hum-pred-0038,human_pred,,oai-0151,A,True
+hum-pred-0039,human_pred,,ant-001,B,False
+hum-pred-0040,human_pred,,oai-0493,B,False
+hum-pred-0041,human_pred,,oai-0014,B,False
+hum-pred-0042,human_pred,,oai-0104,A,True
+hum-pred-0043,human_pred,,oai-0006,B,False
+hum-pred-0044,human_pred,,oai-0233,B,False
+hum-pred-0045,human_pred,,oai-0144,B,False
+hum-pred-0046,human_pred,,oai-0236,A,True
+hum-pred-0047,human_pred,,oai-0527,A,True
+hum-pred-0048,human_pred,,oai-0080,B,False
+hum-pred-0049,human_pred,,oai-0035,B,False
+hum-pred-0050,human_pred,,oai-0073,B,False
+hum-pred-0051,human_pred,,oai-0284|oai-0358|oai-0397|oai-0398,AB,False
+hum-pred-0052,human_pred,,oai-0458|oai-0532,AB,False
+hum-pred-0053,human_pred,,oai-0012,A,True
+hum-pred-0054,human_pred,,ant-004,B,False
+hum-pred-0055,human_pred,,oai-0049,A,True
+hum-pred-0056,human_pred,,oai-0029,A,True
+hum-pred-0057,human_pred,,oai-0389,B,False
+hum-pred-0058,human_pred,,oai-0349,A,True
+hum-pred-0059,human_pred,,oai-0148,B,False
+hum-pred-0060,human_pred,,oai-0009|oai-0010,AB,False
+hum-pred-0061,human_pred,,oai-0209,B,False
+hum-pred-0062,human_pred,,ant-004,B,False
+hum-pred-0063,human_pred,,oai-0555,B,False
+hum-pred-0064,human_pred,,oai-0052|oai-0148,B,False
+hum-pred-0065,human_pred,,oai-0208,A,True
+hum-pred-0066,human_pred,,oai-0172,B,False
+hum-pred-0067,human_pred,,oai-0233,B,False
+hum-pred-0068,human_pred,,oai-0175,B,False
+hum-pred-0069,human_pred,,oai-0729,B,False
+hum-pred-0070,human_pred,,oai-0203,A,True
+hum-pred-0071,human_pred,,oai-0106|oai-0193,A,True
+hum-pred-0072,human_pred,,oai-0407,A,True
+hum-pred-0073,human_pred,,oai-0229|oai-0633,B,False
+hum-pred-0074,human_pred,,oai-0229,B,False
+hum-pred-0076,human_pred,,oai-0232,B,False
+hum-pred-0077,human_pred,,oai-0014,B,False
+hum-pred-0078,human_pred,,oai-0052,B,False
+hum-pred-0079,human_pred,,oai-0073,B,False
+hum-pred-0080,human_pred,,ant-004,B,False
+hum-pred-0081,human_pred,,oai-0208|oai-0504,A,True
+hum-pred-0082,human_pred,,oai-0017|oai-0591,A,True
+hum-pred-0083,human_pred,,oai-0732,B,False
+hum-pred-0084,human_pred,,oai-0212|oai-0504,AB,False
+hum-pred-0085,human_pred,,oai-0542,B,False
+hum-pred-0086,human_pred,,oai-0253,A,True
+hum-pred-0087,human_pred,,oai-0132,B,False
+hum-pred-0088,human_pred,,oai-0676,A,True
+hum-pred-0089,human_pred,,oai-0338,B,False
+hum-pred-0090,human_pred,,oai-0464,A,True
+hum-pred-0091,human_pred,,oai-0364|oai-0680,A,True
+hum-pred-0092,human_pred,,oai-0229|oai-0633,B,False
+hum-pred-0093,human_pred,,oai-0564,A,True
+hum-pred-0094,human_pred,,oai-0236,A,True
+hum-pred-0095,human_pred,,oai-0557,B,False
+hum-pred-0096,human_pred,,oai-0712,B,False
+hum-pred-0097,human_pred,,oai-0190,A,True
+hum-pred-0098,human_pred,,oai-0106,A,True
+hum-pred-0099,human_pred,,oai-0392,A,True
+hum-pred-0100,human_pred,,oai-0253,A,True
+hum-pred-0101,human_pred,,oai-0756,B,False
+hum-pred-0102,human_pred,,oai-0253,A,True
+hum-pred-0103,human_pred,,oai-0495,A,True
+hum-pred-0104,human_pred,,oai-0631,A,True
+hum-pred-0105,human_pred,,oai-0150,B,False
+hum-pred-0106,human_pred,,oai-0587,A,True
+hum-pred-0107,human_pred,,oai-0171,A,True
+hum-pred-0108,human_pred,,oai-0500,B,False
+hum-pred-0109,human_pred,,oai-0100,A,True
+hum-pred-0110,human_pred,,oai-0564,A,True
+hum-pred-0111,human_pred,,oai-0208,A,True
+hum-pred-0112,human_pred,,oai-0106,A,True
+hum-pred-0113,human_pred,,oai-0755,A,True
+hum-pred-0114,human_pred,,oai-0561,B,False
+hum-pred-0115,human_pred,,oai-0690,A,True
+hum-pred-0116,human_pred,,oai-0591,A,True
+hum-pred-0117,human_pred,,oai-0094,A,True
+hum-pred-0118,human_pred,,oai-0464,A,True
+hum-pred-0119,human_pred,,oai-0212,B,False
+hum-pred-0120,human_pred,,oai-0729,B,False
+hum-pred-0121,human_pred,,goo-003,B,False
+hum-pred-0122,human_pred,,oai-0048,B,False
+hum-pred-0123,human_pred,,oai-0729,B,False
+hum-pred-0124,human_pred,,oai-0009,A,True
+hum-pred-0125,human_pred,,oai-0625,A,True
+hum-pred-0126,human_pred,,oai-0701,B,False
+hum-pred-0127,human_pred,,oai-0577,A,True
+hum-pred-0128,human_pred,,oai-0365,B,False
+hum-pred-0129,human_pred,,oai-0698,B,False
+hum-pred-0130,human_pred,,oai-0172,B,False
+hum-pred-0131,human_pred,,oai-0410,A,True
+hum-pred-0132,human_pred,,oai-0350,A,True
+hum-pred-0133,human_pred,,oai-0564,A,True
+hum-pred-0134,human_pred,,oai-0212,B,False
+hum-pred-0135,human_pred,,oai-0236,A,True
+hum-pred-0136,human_pred,,oai-0624,B,False
+hum-pred-0137,human_pred,,oai-0035,B,False
+hum-pred-0138,human_pred,,oai-0015,B,False
+hum-pred-0139,human_pred,,oai-0338,B,False
+hum-pred-0140,human_pred,,oai-0577,A,True
+hum-pred-0141,human_pred,,oai-0695,B,False
+hum-pred-0142,human_pred,,oai-0552,B,False
+hum-pred-0143,human_pred,,oai-0372,B,False
+hum-pred-0144,human_pred,,oai-0690,A,True
+hum-pred-0145,human_pred,,oai-0120,A,True
+hum-pred-0146,human_pred,,oai-0107,B,False
+hum-pred-0147,human_pred,,oai-0330,B,False
+hum-pred-0148,human_pred,,oai-0358,B,False
+hum-pred-0149,human_pred,,oai-0233,B,False
+hum-pred-0150,human_pred,,oai-0583,B,False
+hum-pred-0151,human_pred,,oai-0075,B,False
+hum-pred-0152,human_pred,,oai-0035,B,False
+hum-pred-0153,human_pred,,oai-0542,B,False
+hum-pred-0154,human_pred,,oai-0044,A,True
+hum-pred-0155,human_pred,,oai-0065,B,False
+hum-pred-0156,human_pred,,oai-0264,A,True
+hum-pred-0157,human_pred,,oai-0044,A,True
+hum-pred-0158,human_pred,,oai-0012,A,True
+hum-pred-0159,human_pred,,oai-0698,B,False
+hum-pred-0160,human_pred,,oai-0155,B,False
+hum-pred-0161,human_pred,,ant-001,B,False
+hum-pred-0162,human_pred,,oai-0559,A,True
+hum-pred-0163,human_pred,,oai-0095,A,True
+hum-pred-0164,human_pred,,oai-0698,B,False
+hum-pred-0165,human_pred,,oai-0665,A,True
+hum-pred-0166,human_pred,,oai-0624,B,False
+hum-pred-0167,human_pred,,oai-0053,A,True
+hum-pred-0168,human_pred,,oai-0107,B,False
+hum-pred-0169,human_pred,,oai-0701,B,False
+hum-pred-0170,human_pred,,oai-0052,B,False
+hum-pred-0171,human_pred,,oai-0024,A,True
+hum-pred-0172,human_pred,,oai-0613,A,True
+hum-pred-0173,human_pred,,oai-0613,A,True
+hum-pred-0174,human_pred,,oai-0591,A,True
+hum-pred-0175,human_pred,,oai-0126,B,False
+hum-pred-0176,human_pred,,oai-0015,B,False
+hum-pred-0177,human_pred,,oai-0156,B,False
+hum-pred-0178,human_pred,,oai-0171,A,True
+hum-pred-0179,human_pred,,oai-0136,A,True
+hum-pred-0180,human_pred,,oai-0037,A,True
+hum-pred-0181,human_pred,,oai-0032,A,True
+hum-pred-0182,human_pred,,ant-001|oai-0178|oai-0588,B,False
+hum-pred-0183,human_pred,,oai-0596,A,True
+hum-pred-0184,human_pred,,oai-0639,B,False
+hum-pred-0185,human_pred,,oai-0275,B,False
+hum-pred-0186,human_pred,,oai-0639,B,False
+hum-pred-0187,human_pred,,oai-0690,A,True
+hum-pred-0188,human_pred,,oai-0547,B,False
+hum-pred-0189,human_pred,,oai-0746,A,True
+hum-pred-0190,human_pred,,oai-0041,A,True
+hum-pred-0191,human_pred,,oai-0132,B,False
+hum-pred-0192,human_pred,,oai-0756,B,False
+hum-pred-0193,human_pred,,oai-0094,A,True
+hum-pred-0194,human_pred,,oai-0643,A,True
+hum-pred-0195,human_pred,,oai-0500,B,False
+hum-pred-0196,human_pred,,oai-0275,B,False
+hum-pred-0197,human_pred,,oai-0444,B,False
+hum-pred-0198,human_pred,,oai-0561,B,False
+hum-pred-0199,human_pred,,oai-0016,A,True
+hum-pred-0200,human_pred,,oai-0746,A,True
+hum-pred-0201,human_pred,,oai-0555,B,False
+hum-pred-0202,human_pred,,oai-0458,B,False
+hum-pred-0203,human_pred,,oai-0440,A,True
+hum-pred-0204,human_pred,,oai-0264,A,True
+hum-pred-0205,human_pred,,oai-0372,B,False
+hum-pred-0206,human_pred,,oai-0349|oai-0438|oai-0589,AB,False
+hum-pred-0207,human_pred,,oai-0080,B,False
+hum-pred-0209,human_pred,,oai-0577,A,True
+hum-pred-0210,human_pred,,oai-0682,A,True
+hum-pred-0211,human_pred,,oai-0682,A,True
+hum-pred-0212,human_pred,,oai-0471,A,True
+hum-pred-0213,human_pred,,oai-0029,A,True
+hum-pred-0214,human_pred,,oai-0676,A,True
+hum-pred-0215,human_pred,,goo-008,A,True
+hum-pred-0217,human_pred,,oai-0755,A,True
+hum-pred-0218,human_pred,,oai-0019,A,True
+hum-pred-0219,human_pred,,oai-0688,B,False
+hum-pred-0220,human_pred,,oai-0542,B,False
+hum-pred-0221,human_pred,,oai-0495,A,True
+hum-pred-0222,human_pred,,oai-0065,B,False
+hum-pred-0223,human_pred,,oai-0037,A,True
+hum-pred-0224,human_pred,,oai-0659,B,False
+hum-pred-0225,human_pred,,oai-0349,A,True
+hum-pred-0226,human_pred,,oai-0639,B,False
+hum-pred-0227,human_pred,,oai-0075,B,False
+hum-pred-0228,human_pred,,oai-0500,B,False
+hum-pred-0229,human_pred,,oai-0062,A,True
+hum-pred-0230,human_pred,,oai-0699,B,False
+hum-pred-0231,human_pred,,oai-0699,B,False
+hum-pred-0232,human_pred,,oai-0053,A,True
+hum-pred-0233,human_pred,,oai-0104,A,True
+hum-pred-0234,human_pred,,oai-0547,B,False
+hum-pred-0235,human_pred,,oai-0682,A,True
+hum-pred-0236,human_pred,,oai-0387|oai-0545,A,True
+hum-pred-0237,human_pred,,oai-0107,B,False
+hum-pred-0238,human_pred,,oai-0153|oai-0310,AB,False
+hum-pred-0239,human_pred,,oai-0073,B,False
+hum-pred-0240,human_pred,,oai-0049,A,True
+hum-pred-0241,human_pred,,oai-0338,B,False
+hum-pred-0242,human_pred,,oai-0732,B,False
+hum-pred-0243,human_pred,,oai-0458|oai-0532,AB,False
+hum-pred-0244,human_pred,,oai-0340,B,False
+hum-pred-0245,human_pred,,oai-0746,A,True
+hum-pred-0247,human_pred,,oai-0603,B,False
+hum-pred-0248,human_pred,,oai-0002,A,True
+hum-pred-0249,human_pred,,oai-0019,A,True
+hum-pred-0250,human_pred,,oai-0092|oai-0439,AB,False
+hum-pred-0251,human_pred,,oai-0659,B,False
+hum-pred-0252,human_pred,,oai-0756,B,False
+hum-pred-0253,human_pred,,oai-0016,A,True
+hum-pred-0254,human_pred,,oai-0688,B,False
+hum-pred-0255,human_pred,,goo-009,A,True
+hum-pred-0256,human_pred,,oai-0048,B,False
+hum-pred-0257,human_pred,,oai-0665,A,True
+hum-pred-0258,human_pred,,oai-0587,A,True
+hum-pred-0259,human_pred,,oai-0630,B,False
+hum-pred-0260,human_pred,,oai-0190,A,True
+hum-pred-0261,human_pred,,oai-0532,A,True
+hum-pred-0262,human_pred,,goo-010,A,True
+hum-pred-0263,human_pred,,oai-0665,A,True
+hum-pred-0264,human_pred,,oai-0515,A,True
+hum-pred-0265,human_pred,,oai-0555,B,False
+hum-pred-0267,human_pred,,goo-004,A,True
+hum-pred-0268,human_pred,,oai-0126,B,False
+hum-pred-0269,human_pred,,oai-0471,A,True
+hum-pred-0270,human_pred,,oai-0186,A,True
+hum-pred-0271,human_pred,,oai-0561,B,False
+hum-pred-0272,human_pred,,oai-0002,A,True
+hum-pred-0273,human_pred,,oai-0016,A,True
+hum-pred-0274,human_pred,,oai-0136,A,True
+hum-pred-0275,human_pred,,oai-0131,B,False
+hum-pred-0276,human_pred,,oai-0547,B,False
+hum-pred-0277,human_pred,,oai-0444,B,False
+hum-pred-0278,human_pred,,oai-0330,B,False
+hum-pred-0279,human_pred,,oai-0053,A,True
+hum-pred-0280,human_pred,,oai-0643,A,True
+hum-pred-0281,human_pred,,oai-0136,A,True
+hum-pred-0282,human_pred,,oai-0392|oai-0457|oai-0557,AB,False
+hum-pred-0283,human_pred,,oai-0109,A,True
+hum-pred-0284,human_pred,,oai-0340,B,False
+hum-pred-0285,human_pred,,oai-0502,A,True
+hum-pred-0286,human_pred,,oai-0712,B,False
+hum-pred-0287,human_pred,,oai-0699,B,False
+hum-pred-0288,human_pred,,oai-0521,B,False
+hum-pred-0289,human_pred,,oai-0407,A,True
+hum-pred-0290,human_pred,,oai-0171,A,True
+hum-pred-0291,human_pred,,oai-0448,A,True
+hum-pred-0292,human_pred,,oai-0596,A,True
+hum-pred-0293,human_pred,,oai-0643,A,True
+hum-pred-0294,human_pred,,oai-0457,B,False
+hum-pred-0295,human_pred,,goo-009,A,True
+hum-pred-0296,human_pred,,oai-0170|oai-0252,AB,False
+hum-pred-0297,human_pred,,oai-0504,A,True
+hum-pred-0299,human_pred,,oai-0527,A,True
+hum-pred-0300,human_pred,,oai-0062|oai-0631,A,True
+hum-pred-0301,human_pred,,oai-0104,A,True
+hum-pred-0302,human_pred,,oai-0132,B,False
+hum-pred-0304,human_pred,,oai-0264,A,True
+hum-pred-0305,human_pred,,oai-0448,A,True
+hum-pred-0306,human_pred,,oai-0012,A,True
+hum-pred-0307,human_pred,,oai-0172,B,False
+hum-pred-0308,human_pred,,oai-0144,B,False
+hum-pred-0309,human_pred,,oai-0365,B,False
+hum-pred-0310,human_pred,,oai-0590,B,False
+hum-pred-0311,human_pred,,oai-0041,A,True
+hum-pred-0312,human_pred,,oai-0583,B,False
+hum-pred-0313,human_pred,,oai-0590,B,False
+hum-pred-0314,human_pred,,oai-0613,A,True
+hum-pred-0315,human_pred,,oai-0190,A,True
+hum-pred-0316,human_pred,,oai-0438|oai-0625,AB,False
+hum-pred-0317,human_pred,,oai-0596,A,True
+hum-pred-0318,human_pred,,oai-0164,A,True
+hum-pred-0319,human_pred,,oai-0094,A,True
+hum-pred-0320,human_pred,,oai-0590,B,False
+hum-pred-0321,human_pred,,oai-0554,B,False
+hum-pred-0322,human_pred,,oai-0032,A,True
+hum-pred-0323,human_pred,,oai-0457|oai-0499,AB,False
+hum-pred-0324,human_pred,,oai-0695,B,False
+hum-pred-0325,human_pred,,oai-0659,B,False
+hum-pred-0326,human_pred,,oai-0164,A,True
+hum-pred-0327,human_pred,,oai-0738,A,True
+hum-pred-0328,human_pred,,oai-0164,A,True
+hum-pred-0329,human_pred,,oai-0660,A,True
+hum-pred-0330,human_pred,,oai-0680,A,True
+hum-pred-0331,human_pred,,oai-0024,A,True
+hum-pred-0332,human_pred,,ant-003,B,False
+hum-pred-0333,human_pred,,oai-0203,A,True
+hum-pred-0334,human_pred,,oai-0392|oai-0464|oai-0499|oai-0557,AB,False
+hum-pred-0335,human_pred,,oai-0439,B,False
+hum-pred-0336,human_pred,,oai-0527,A,True
+hum-pred-0337,human_pred,,oai-0488,A,True
+hum-pred-0338,human_pred,,oai-0689,A,True
+hum-pred-0339,human_pred,,ant-003,B,False
+hum-pred-0340,human_pred,,oai-0131,B,False
+hum-pred-0341,human_pred,,oai-0019,A,True
+hum-pred-0342,human_pred,,oai-0630,B,False
+hum-pred-0343,human_pred,,oai-0150,B,False
+hum-pred-0344,human_pred,,oai-0154|oai-0680,AB,False
+hum-pred-0345,human_pred,,oai-0559,A,True
+hum-pred-0346,human_pred,,oai-0075,B,False
+hum-pred-0347,human_pred,,oai-0499,A,True
+hum-pred-0348,human_pred,,oai-0701,B,False
+hum-pred-0349,human_pred,,oai-0609,B,False
+hum-pred-0350,human_pred,,oai-0201,B,False
+hum-pred-0351,human_pred,,oai-0024,A,True
+hum-pred-0352,human_pred,,goo-009,A,True
+hum-pred-0353,human_pred,,oai-0376,A,True
+hum-pred-0354,human_pred,,oai-0463,A,True
+hum-pred-0355,human_pred,,oai-0100,A,True
+hum-pred-0356,human_pred,,ant-003,B,False
+hum-pred-0357,human_pred,,oai-0463|oai-0493,AB,False
+hum-pred-0358,human_pred,,oai-0587,A,True
+hum-pred-0359,human_pred,,oai-0015,B,False
+hum-pred-0360,human_pred,,oai-0109,A,True
+hum-pred-0361,human_pred,,oai-0521,B,False
+hum-pred-0362,human_pred,,oai-0041,A,True
+hum-pred-0363,human_pred,,oai-0488,A,True
+hum-pred-0364,human_pred,,oai-0397|oai-0399,AB,False
+hum-pred-0365,human_pred,,oai-0439,B,False
+hum-pred-0366,human_pred,,oai-0562,B,False
+hum-pred-0368,human_pred,,oai-0471,A,True
+hum-pred-0369,human_pred,,oai-0448,A,True
+hum-pred-0370,human_pred,,oai-0586,B,False
+hum-pred-0371,human_pred,,oai-0444,B,False
+hum-pred-0372,human_pred,,oai-0029,A,True
+hum-pred-0373,human_pred,,goo-001,B,False
+hum-pred-0374,human_pred,,oai-0095,A,True

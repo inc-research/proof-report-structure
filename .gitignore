@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+# text of the papers, and everything computed from it token by token: rebuild with the steps in README.md
+prove/corpus_proofs/raw/
+prove/corpus_proofs/ir/
+prove/corpus_proofs/docs/
+prove/corpus_proofs/math/
+prove/catalog_meta/
+trials/cache/
+trials/results/prf_parts/
+trials/tagger_check/

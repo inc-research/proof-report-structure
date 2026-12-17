@@ -1,0 +1,46 @@
+quantity,value
+sets,10
+words,396
+cannot_judge,0
+wrong_ai,0.14646464646464646
+wrong_human,0.14646464646464646
+wrong_extra,0.0
+wrong_extra_lo,-0.07070707070707069
+wrong_extra_hi,0.0707070707070707
+wrong_first_ai,0.15656565656565657
+wrong_first_human,0.14646464646464646
+wrong_first_extra,-0.01010101010101011
+wrong_first_extra_lo,-0.0808080808080808
+wrong_first_extra_hi,0.06060606060606062
+verdict,does not account for the differences
+repeats,24
+repeats_same,22
+"human: tagger PROPN, marker NOUN",6
+"ai: tagger CONJ, marker ADP",5
+"human: tagger PRON, marker DET",4
+"human: tagger CONJ, marker ADV",4
+"human: tagger CONJ, marker ADP",4
+"ai: tagger PROPN, marker NOUN",3
+"ai: tagger ADJ, marker NOUN",3
+"ai: tagger VERB, marker ADJ",2
+"ai: tagger NOUN, marker VERB",2
+"ai: tagger CONJ, marker ADV",2
+"human: tagger OTHER, marker NUM",2
+"human: tagger NOUN, marker NUM",2
+"ai: tagger VERB, marker NOUN",2
+"ai: tagger NOUN, marker ADJ",2
+"ai: tagger CONJ, marker VERB",1
+"human: tagger PRON, marker ADV",1
+"human: tagger NOUN, marker VERB",1
+"human: tagger CONJ, marker DET",1
+"ai: tagger CONJ, marker NOUN",1
+"ai: tagger DET, marker CONJ",1
+"human: tagger ADP, marker ADV",1
+"human: tagger ADJ, marker NOUN",1
+"human: tagger ADJ, marker ADV",1
+"ai: tagger ADV, marker ADJ",1
+"ai: tagger DET, marker ADP",1
+"ai: tagger PROPN, marker ADJ",1
+"ai: tagger PRON, marker DET",1
+"ai: tagger OTHER, marker NUM",1
+"human: tagger ADJ, marker PROPN",1
