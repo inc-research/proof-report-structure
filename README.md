@@ -3,7 +3,8 @@
 Code, readings and result tables for the paper by Ian Carleton (software@inc-research.com,
 ORCID [0009-0000-5071-0367](https://orcid.org/0009-0000-5071-0367)).
 **Read the paper:** [`paper.pdf`](paper.pdf) (also as [`paper.html`](paper.html): download it and open it in a browser).
-**Archived copy (version 1.0.0):** [doi.org/10.5281/zenodo.25338562](https://doi.org/10.5281/zenodo.25338562) on Zenodo.
+**Archived on Zenodo (all versions):** [doi.org/10.5281/zenodo.25362793](https://doi.org/10.5281/zenodo.25362793). Version 1.0.0 prints the DOI
+10.5281/zenodo.25338562, which was reserved during a Zenodo outage and never registered: use the DOI above.
 
 ![Each paper's mean position on H and S](trials/figures/wbr_01_telescope.png)
 
@@ -101,4 +102,4 @@ This study was carried out with Claude, a model made by Anthropic. The paper's D
 author did.
 
 To cite this work, see `CITATION.cff`, or cite: Carleton, I. (2026). *The informational structure of AI-lab proof reports,
-compared with human proof papers* (version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25338562
+compared with human proof papers* (version 1.0.1). Zenodo. https://doi.org/10.5281/zenodo.25362793

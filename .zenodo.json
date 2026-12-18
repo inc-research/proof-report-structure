@@ -1,0 +1,36 @@
+{
+  "title": "The informational structure of AI-lab proof reports, compared with human proof papers",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "version": "1.0.1",
+  "language": "eng",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Carleton, Ian",
+      "orcid": "0009-0000-5071-0367"
+    }
+  ],
+  "description": "<p>AI laboratories now publish mathematical results, many of them with machine-checked proofs, in reports written in ordinary mathematical prose. We treat these AI-lab proof reports (below, AI-lab reports) as observable traces of how they were generated, and ask whether their sequential structure differs from that of human proof papers.</p><p>A text is one point in a combinatorial space: the space of all sequences that can be built from its symbols. We take a geometric view of information: measures built on information theory and recurrence give each text a position in a space. We observe that space through three readings. Word-Class Entropy (H) and Local Combinatorial Entropy (S) describe how a passage is built. Schema Recurrence (M) describes how far it returns to the words it has introduced.</p><p>We compared 200 AI-lab reports with human papers from before 2023: one matched on field and length (199 pairs), and the papers each AI-lab report cites (177 pairs). The AI-lab reports were lower on all three readings. The largest difference was on S, lower in 97% of matched pairs (d = −2.76). Their passages also held more schema uses, and more varied ones, while a smaller share of those uses were repeats. A standardised distance that places one AI-lab report against the human field was chosen on half of the pairs and met its pre-stated bar on the other half. That guards the choice of score. It is not an independent replication, because the first comparison had used all the pairs.</p><p>Era and authorship cannot be separated here: every human paper predates 2023 and every AI-lab report is from 2026. Of the AI-lab reports, 93% come from one laboratory. We measured structure. We did not measure correctness, quality or the experience of reading. Within those limits, the core vector (H, S, M) clearly separates the two groups, and can place a single AI-lab report against the human field.</p><p>Version 1.0.1. This record is an archive of https://github.com/inc-research/proof-report-structure at tag v1.0.1: the paper (paper.pdf, paper.html) with the code, readings, frozen plans and result tables.</p><p>Version 1.0.0 prints the DOI 10.5281/zenodo.25338562, which was reserved during a Zenodo outage and never registered. Use the all-versions DOI 10.5281/zenodo.25362793.</p><p>Licences: the paper and figures are CC BY 4.0; the code and result tables are MIT. The papers studied keep their own licences, listed in trials/results/wb_paper_list.csv.</p><p>This study was carried out with Claude, a model made by Anthropic. The paper&#x27;s Disclosure says what it did and what the author did.</p>",
+  "keywords": [
+    "AI-generated mathematics",
+    "AI-lab proof reports",
+    "mathematical writing",
+    "information theory",
+    "entropy",
+    "recurrence analysis",
+    "part-of-speech tagging",
+    "word-class entropy",
+    "matched-pair comparison",
+    "computational linguistics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/inc-research/proof-report-structure",
+      "relation": "isSupplementedBy",
+      "resource_type": "software",
+      "scheme": "url"
+    }
+  ]
+}

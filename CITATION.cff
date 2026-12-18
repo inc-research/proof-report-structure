@@ -9,9 +9,9 @@ authors:
     orcid: "https://orcid.org/0009-0000-5071-0367"
 repository-code: "https://github.com/inc-research/proof-report-structure"
 license: MIT
-version: 1.0.0
+version: 1.0.1
 date-released: "2026-12-17"
-doi: "10.5281/zenodo.25338562"
+doi: "10.5281/zenodo.25362793"
 preferred-citation:
   type: report
   title: "The informational structure of AI-lab proof reports, compared with human proof papers"
@@ -20,8 +20,8 @@ preferred-citation:
       given-names: Ian
       orcid: "https://orcid.org/0009-0000-5071-0367"
   year: 2026
-  version: 1.0.0
-  doi: "10.5281/zenodo.25338562"
+  version: 1.0.1
+  doi: "10.5281/zenodo.25362793"
   publisher:
     name: Zenodo
-  url: "https://doi.org/10.5281/zenodo.25338562"
+  url: "https://doi.org/10.5281/zenodo.25362793"
